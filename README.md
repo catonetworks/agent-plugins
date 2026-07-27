@@ -1,6 +1,6 @@
 # Cato Networks Marketplace
 
-A plugin marketplace published by Cato Networks
+A plugin marketplace published by Cato Networks.
 
 ## Plugins
 
